@@ -1,0 +1,25 @@
+# Personal and local runtime files
+.env
+.env.*
+*.db
+*.sqlite*
+*.log
+*.pem
+*.key
+*.pfx
+*.exe
+*.zip
+*.pyc
+.venv/
+.temp/
+.pytest_cache/
+__pycache__/
+node_modules/
+/data/
+output/
+reports/
+cache/
+dist/
+release/
+my-materials/
+*.tsbuildinfo

@@ -1,0 +1,20 @@
+#platformLedger{margin:20px 0;padding:clamp(16px,2.7vw,32px);border:1px solid #d6dde6;background:#fcfdff;border-radius:22px;color:#202e40;overflow-wrap:anywhere}
+#platformLedger h2{font-size:clamp(22px,2.4vw,32px);letter-spacing:-.045em}
+#platformLedger h3{font-size:17px}
+#platformLedger p{color:#556477;line-height:1.6;margin:4px 0}
+#platformLedger .ledger-heading,#platformLedger .ledger-actions,#platformLedger .ledger-filters,#platformLedger article>div:first-child{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#platformLedger .ledger-heading{justify-content:space-between;align-items:start}
+#platformLedger .ledger-actions a,#platformLedger button{font-size:13px;min-height:38px;display:inline-flex;align-items:center;padding:6px 10px}
+#platformLedger [data-ledger-status]{color:#375b81;font-size:13px}
+#platformLedger .ledger-filters{margin:12px 0;align-items:end}
+#platformLedger [aria-pressed=true]{background:#e7effb;color:#193a68}
+#platformLedger label{display:grid;gap:5px;font-size:13px;color:#45566c;min-width:0}
+#platformLedger :is(select,input){width:100%;min-width:0}
+#platformLedger [data-ledger-form]{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));align-items:end;gap:12px;margin:18px 0;padding:16px;background:#f4f7fa;border:1px solid #dce2eb;border-radius:14px}
+#platformLedger form>:is(h3,p,.ledger-actions){grid-column:1/-1}
+#platformLedger [data-ledger-list]{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:10px}
+#platformLedger article{min-width:0;border:1px solid #dfe5ec;border-radius:12px;background:white;padding:13px}
+#platformLedger .ledger-badge{font-size:12px;border-radius:16px;background:#edf1f6;color:#395572;padding:2px 8px}
+#platformLedger .ledger-badge[data-status=已过期]{background:#fbe9e7;color:#953d37}
+#platformLedger .ledger-badge[data-status=即将到期]{background:#fff0d3;color:#765724}
+@media(max-width:650px){#platformLedger{padding:14px;border-radius:16px;margin:14px 0}#platformLedger :is(button,input,select,.ledger-actions a){min-height:44px}#platformLedger .ledger-filters>label{flex:1 1 130px}#platformLedger [data-ledger-form]{grid-template-columns:minmax(0,1fr)}}

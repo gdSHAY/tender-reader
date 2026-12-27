@@ -1,0 +1,9 @@
+#generalTools .sectionhead{margin:0 0 14px;align-items:flex-end;gap:8px;flex-wrap:wrap}
+#generalTools .sectionhead small{color:#586779}
+#generalTools .chips{gap:7px;flex-wrap:wrap;margin:12px 0}
+#generalTools [aria-pressed=true],#engineeringTools [aria-pressed=true]{background:#e5edf9!important;border-color:#96b1d3!important;color:#173c6c!important}
+#generalTools [data-general-panel]{border:0;background:transparent;box-shadow:none;padding:0;margin:14px 0;border-radius:0}
+#generalTools [data-general-panel]>.item{border:1px solid #dce2e8;border-radius:13px;padding:12px;background:#fff}
+#generalTools [data-quote-line]{display:grid;grid-template-columns:2fr .7fr 1fr 1fr auto;align-items:end;gap:8px;padding:11px;border:1px solid #dce2e8;border-radius:12px;margin-bottom:8px}
+#generalTools [data-general-panel] .muted{color:#596779}
+@media(max-width:850px){#generalTools [data-quote-line]{grid-template-columns:1fr 1fr}#generalTools [data-quote-line] label:first-child{grid-column:1/-1}}

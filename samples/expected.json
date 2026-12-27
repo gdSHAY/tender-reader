@@ -1,0 +1,32 @@
+{
+  "sample_type": "完全虚构脱敏测试材料，不是真实招标文件脱敏副本",
+  "fields": {
+    "项目名称": {"value": "某市公共服务中心设备采购项目（虚构脱敏）", "pages": [1], "status": "已提取"},
+    "项目编号": {"value": "TEST-2026-001", "pages": [1], "status": "已提取"},
+    "招标人": {"value": "某公共服务中心（虚构单位）", "pages": [1], "status": "已提取"},
+    "预算金额": {"value": "人民币120万元", "pages": [1], "status": "已提取"},
+    "最高限价": {"value": "人民币110万元", "pages": [1], "status": "已提取"},
+    "工期或服务期": {"value": "合同签订后60日内完成交付。", "pages": [1], "status": "已提取"},
+    "文件获取时间": {"value": "2026年10月08日09:00 至 2026年10月12日17:00", "pages": [1], "status": "已提取"},
+    "投标截止时间": {"values": ["2026年10月20日09:00", "2026年10月22日09:00"], "pages": [1, 5], "status": "需核对"},
+    "开标时间": {"value": "2026年10月20日09:30", "pages": [1], "status": "已提取"},
+    "招标代理机构": {"value": "未找到", "pages": [], "status": "未找到"},
+    "项目地点": {"value": "未找到", "pages": [], "status": "未找到"},
+    "答疑或提问截止时间": {"value": "未找到", "pages": [], "status": "未找到"},
+    "保证金截止时间": {"value": "未找到", "pages": [], "status": "未找到"}
+  },
+  "clauses": [
+    {"category": "资格条件", "contains": "独立承担民事责任", "page": 2},
+    {"category": "资格条件", "contains": "专业承包二级", "page": 2},
+    {"category": "资格条件", "contains": "不接受联合体", "page": 2},
+    {"category": "资格条件", "contains": "失信被执行人名单", "page": 2},
+    {"category": "资格条件", "contains": "依法缴纳税收和社会保障资金", "page": 2},
+    {"category": "评分标准", "contains": "价格分", "page": 3},
+    {"category": "评分标准", "contains": "技术方案", "page": 3},
+    {"category": "评分标准", "contains": "同类业绩", "page": 3},
+    {"category": "否决投标条款", "contains": "未按要求签字或者盖章", "page": 4},
+    {"category": "否决投标条款", "contains": "超过最高限价", "page": 4},
+    {"category": "否决投标条款", "contains": "不通过资格审查", "page": 4},
+    {"category": "否决投标条款", "contains": "逾期送达", "page": 4}
+  ]
+}
